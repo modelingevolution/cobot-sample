@@ -8,7 +8,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="RocketWelder.SDK.Automation" Version="1.1.47" />
+    <PackageReference Include="RocketWelder.SDK.Automation" Version="1.2.5" />
     <PackageReference Include="ModelingEvolution.Drawing" Version="1.1.5.51" />
   </ItemGroup>
 

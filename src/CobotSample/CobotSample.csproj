@@ -1,15 +1,14 @@
 <Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-    <OutputType>Exe</OutputType>
     <TargetFramework>net10.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="RocketWelder.SDK.Automation" Version="1.2.5" />
-    <PackageReference Include="ModelingEvolution.Drawing" Version="1.1.5.51" />
+    <PackageReference Include="RocketWelder.SDK.Automation" Version="1.2.7" />
+    <PackageReference Include="ModelingEvolution.Drawing" Version="1.4.0.55" />
   </ItemGroup>
 
 </Project>
